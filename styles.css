@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,700&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "poppens",serif;
+}
+
+body{
+    background-color: bisque;
+    margin: 0;
+}
+.container{
+  max-width: 1100px;
+  margin: auto;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem auto;
+    max-width: 1200px;
+    padding: 0 0.5rem;
+}
+
+.navigation ul{
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+
+.navigation a{
+    text-decoration: none;
+    color: black;
+}
+
+.navigation a:hover{
+    color: rgb(88, 51, 2);
+}
+
+.logo{
+    width: 120px;
+    height: auto;
+}
+
+hr{
+    opacity: 20%;
+}
+
+
+
+
+.hero{
+   display: flex;
+  align-items: center;  /* يمين ويسار بنفس المستوى */
+  justify-content: space-around; /* تباعد جيد بينهم */
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+.herobtns a {
+  padding: 0.5rem 1rem;   /* أصغر من قبل */
+  font-size: 14px;         /* حجم خط أصغر */
+  border-radius: 8px;
+}
+
+
+.hero img {
+  width: 300px;
+  height: auto;
+}   
+
+
+.arrow{
+  position: absolute;
+  width: 20px;
+
+  transform: translateX(-18rem) translateY(4.5rem); /* تحريك لليمين قليلاً */
+}
+
+.herosub{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 20px;
+  width: 100%;              /* يأخذ كامل عرض العنصر الأب */
+  align-items: center;    /* يجعل كل شيء في الوسط أفقياً */
+  text-align: center;     /* يجعل النصوص نفسها في الوسط */
+
+   
+}
+
+
+
+.name {
+  font-size: 20px;
+  display: flex;
+  justify-content: flex-end; /* يميل لليمين */
+  margin: 1rem 0;
+
+  margin-left: 150px; /* يحرك النص لليمين شوي */
+}
+
+
+
+
+.title{
+     font-size: 30px;
+  display: flex;
+  justify-content: flex-end; /* يميل لليمين */
+  margin: 1rem 0;
+
+  margin-left: 150px; 
+    color: indianred;
+
+}
+
+.herobtns{
+  
+   display: flex;
+       
+  margin-top: 5rem;    /* مسافة تحت النص */
+
+   display: inline-block; /* يجعلها قابلة للتحكم */
+  text-align: left; 
+
+  justify-content: center; /* يجعل الأزرار في الوسط مع النص */
+
+  gap: 1rem;               /* مسافة بين الأزرار */
+  margin-top: 1rem;        /* مسافة تحت النص */
+  align-self: center;       /* يجعل الأزرار تتبع محاذاة العمود (نفس وسط النص) */
+ 
+  gap: 0.8rem;
+ 
+  justify-content: flex-start;
+
+  margin-left: 150px; /* نفس الرقم اللي حطيتيه للنص */
+
+}
+
+.aboutMe{
+  background-color:brown;
+  color: white;
+  padding: 0.5rem 1rem;
+  margin-right: 1rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+
+
+   margin-right: 1rem;   /* مسافة بينه وبين زر تيك توك */
+  margin-left: 0; 
+}
+
+
+.TikTok{
+   background-color:grey;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  margin-right: 1rem;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+  backdrop-filter: blur(4px);
+}
+.TikTok img {
+  width: 30px;             /* أيقونة صغيرة */
+  height: auto;
+  margin-left: 0.5rem;     /* مسافة بسيطة بين النص والأيقونة */
+  vertical-align: middle;
+}
+
+
+
+.aboutMe{
+  display: flex;
+  justify-content: space-between;
+  margin: 5rem auto;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 1200;
+}
+
+.aboutmeIMG{
+  width: 400px;
+}
+
+.textcontainer{
+    display: flex;
+   flex-direction: column;
+}
+
+.textTitle{
+ display: flex;
+    align-items: center;
+    gap: 5px;
+  font-size: 2rem;
+  }
+  .aboutName{
+    color: aliceblue;
+  }
+  .aboutTitle{
+    color: #000;
+  }
+  .aboutMePar{
+    text-align: justify;
+    color: burlywood;
+    font-size: 1.5rem;
+  }
+  .unolateimg{
+  width: 50px;
+}
+
+.mySweet{
+  background-image:url(backgrond.png) ;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 10rem 10rem;
+  margin: 5rem 0rem;
+}
+
+.sweetContaner{
+  display: flex;
+ flex-direction:column;
+ justify-content: space-around;
+ align-items: left;
+ margin: 5rem auto;
+ max-width: 1200px;
+
+}
+.projectTitle{
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  gap: 5px;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+.mySweet ul{
+  display: flex;
+  list-style-type: none;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+.mySweet li{
+  border-radius: 16px;
+  background-color: darkgray;
+  backdrop-filter: blur(4px);
+  padding: 1rem 4rem;
+}
+.mySweet li img{
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+.mySweet li :hover{
+  transform: scale(1.5);
+}
+ 
+.inspiredConteiner{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  gap: 2rem;
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+.contactTitle{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.contact{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 5rem;
+  gap: 20rem;
+}
+.contact h3 ,.contact a{
+  color:rgb(161, 7, 7);
+  text-decoration: none;
+}
+.emailAndPhone{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.emailAndPhone img{
+  width: 45px;
+  height: auto;
+}
+
+.socialMedia img{
+  width: 55px;
+  height: 55px;
+}
+
+.aboutName{
+  color: #482003;
+}
+
+.socialMedia{
+  display: flex;
+  gap: 120px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+footer {
+  color: rgb(161, 7, 7);
+  padding: 2rem;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media(max-width: 1023px){
+  header{
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+  .hero{
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+  .heroImg{
+    width: 400px;
+  }
+  .name, .title{
+    font-size: 2rem;
+  }
+  .arrow{
+    display: none;
+  }
+  .aboutMe{
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 2rem;
+  }
+  .textcontainer{
+    align-items: center;
+    margin: 0rem 5rem;
+    gap: 1rem;
+  }
+  .aboutName,.aboutTitle{
+    font-size: 2rem;
+  }
+  .unolateimg{
+    width: 60px;
+  }
+  .aboutmeIMG{
+    width: 400px;
+  }
+  .mySweet{
+    padding: 0;
+  }
+  .sweetContaner{
+    padding: 5rem 0rem;
+    gap: 3rem;
+  }
+  .projectTitle{
+    margin-left: 1rem;
+  }
+  .mySweet ul {
+    flex-direction: column;
+    gap: 1rem;
+
+  }
+  .inspiredConteiner{
+    margin: 10rem 5rem;
+    gap: 2rem;
+  }
+  .contact{
+    flex-direction: column;
+    gap: 1rem;
+    margin-right: 0;
+  }
+
+  
+
+
+}
